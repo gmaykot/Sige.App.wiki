@@ -45,8 +45,23 @@ Aapós isso, execute o comando `sudo certbot --nginx` e preencha as opções.
 * sudo apt-get install -y dotnet-sdk-8.0
 * sudo apt-get install -y dotnet-runtime-8.0
 
-## Instalação MySQL Server
-* sudo apt install mysql-server
+## Instalação Docker
+* sudo apt install apt-transport-https ca-certificates curl software-properties-common
+* curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+* echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+* sudo apt update
+* sudo apt install docker-ce docker-ce-cli containerd.io
+### Configuração opcional: sudo usermod -aG docker $USER
+
+## Instalação MySQL (Docker)
+* Copiar arquivo docker-compose.yml
+* docker compose up -d
+
+
+
+
+
+
 
 
 
