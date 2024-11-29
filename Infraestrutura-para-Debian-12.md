@@ -1,6 +1,3 @@
-## Escolher Sistema Operacional
-Sitema operacional Debian 12
-
 ## Atualizações Iniciais
 Acessar o terminal e executar os comandos
 * sudo apt update
