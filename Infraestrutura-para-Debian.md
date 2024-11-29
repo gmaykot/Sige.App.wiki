@@ -1,14 +1,14 @@
 ## Atualizações Iniciais
 Acessar o terminal e executar os comandos
 * sudo apt update
-* sudo apt upgrade -Y
+* sudo apt upgrade -y
 * sudo apt autoremove
 * sudo reboot
 
 ## Instalação do NgInx
-* sudo apt install nginx -Y
+* sudo apt install nginx -y
 * sudo systemctl status nginx
-* sudo apt install ufw -Y
+* sudo apt install ufw -y
 * sudo ufw allow 'Nginx Full'
 
 ## Instalação do Certbot (certificados)
