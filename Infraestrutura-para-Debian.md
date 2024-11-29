@@ -6,9 +6,9 @@ Acessar o terminal e executar os comandos
 * sudo reboot
 
 ## Instalação do NgInx
-* sudo apt install nginx
+* sudo apt install nginx -Y
 * sudo systemctl status nginx
-* sudo apt install ufw
+* sudo apt install ufw -Y
 * sudo ufw allow 'Nginx Full'
 
 ## Instalação do Certbot (certificados)
