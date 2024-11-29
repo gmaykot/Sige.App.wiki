@@ -64,4 +64,7 @@ http {
 * wget https://repo.mysql.com/mysql-apt-config_0.8.33-1_all.deb
 * dpkg -i mysql-apt-config_0.8.33-1_all.deb
 * apt update
-* 
+* apt install mysql-server
+* Rodar script de criação de usuário e base de dados
+
+### Dar privilégio aos usu
