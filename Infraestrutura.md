@@ -39,7 +39,7 @@ http {
 		return 301 https://$host$request_uri;
 	}
 }
-Aapós isso, execute o comando `sudo certbot --nginx` e preencha as opções.
+Após isso, execute o comando `sudo certbot --nginx` e preencha as opções.
 
 #### Substitua o arquivo `nginx.conf` na pasta /etc/nginx e execute:
 * sudo systemctl restart nginx
