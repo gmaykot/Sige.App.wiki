@@ -45,11 +45,13 @@ Após isso, execute o comando `sudo certbot --nginx` e preencha as opções.
 * sudo systemctl restart nginx
 * Crie as pastas **hmg/web**, **hmg/api**, **prd/web** e **prd/api** dentro de /var/www
 * Exclua a pasta **html** dentro de /var/www
+* systemctl restart nginx
 
 ## Instalação .Net 8 SDK
 * wget https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 * sudo dpkg -i packages-microsoft-prod.deb
 * rm packages-microsoft-prod.deb
+* apt update
 * sudo apt-get install -y dotnet-sdk-8.0
 * sudo apt-get install -y dotnet-runtime-8.0
 
