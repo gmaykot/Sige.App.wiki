@@ -18,7 +18,15 @@ Acessar o terminal e executar os comandos
 * sudo apt install certbot python3-certbot-nginx
 
 ### Edite o arquivo deixando apenas o bloco de código abaixo
-events{}
+user www-data;
+worker_processes auto;
+pid /run/nginx.pid;
+error_log /var/log/nginx/error.log;
+
+events {
+	worker_connections 768;
+	# multi_accept on;
+}
 http {
 	include /etc/nginx/mime.types;
 
