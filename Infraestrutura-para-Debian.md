@@ -1,7 +1,7 @@
 ## Atualizações Iniciais
 Acessar o terminal e executar os comandos
 * sudo apt update
-* sudo apt upgrade
+* sudo apt upgrade -Y
 * sudo apt autoremove
 * sudo reboot
 
