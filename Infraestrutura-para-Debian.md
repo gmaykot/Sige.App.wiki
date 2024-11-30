@@ -3,6 +3,7 @@ Acessar o terminal e executar os comandos
 * sudo apt update
 * sudo apt upgrade -y
 * sudo apt autoremove
+* apty install gnupg
 * sudo reboot
 * sudo timedatectl set-timezone America/Sao_Paulo
 * source /etc/default/locale
