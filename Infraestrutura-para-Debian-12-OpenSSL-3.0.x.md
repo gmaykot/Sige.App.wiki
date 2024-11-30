@@ -53,6 +53,11 @@ http {
 * Substituua a pasta /var/www
 * sudo systemctl restart nginx
 
+## Instalação serviços
+Copiar arquivos sige-dotnet-hmg.service e sige-dotnet-prd.service para a pasta /etc/systemd/system
+* systemctl enable sige-dotnet-hmg.service
+* systemctl enable sige-dotnet-prd.service
+
 ## Instalação .Net 8 SDK
 * wget https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 * sudo dpkg -i packages-microsoft-prod.deb
@@ -65,6 +70,7 @@ http {
 * dpkg -i mysql-apt-config_0.8.33-1_all.deb
 * apt update
 * apt install mysql-server
+* Liberar acesso remoto root
 * Rodar script de criação de usuário e base de dados
 
-### Dar privilégio aos usu
+## Rodar GitHub Pipelines
