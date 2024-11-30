@@ -35,7 +35,7 @@ error_log /var/log/nginx/error.log;
 
 events {
 	worker_connections 768;
-
+}
 http {
 	include /etc/nginx/mime.types;
 
