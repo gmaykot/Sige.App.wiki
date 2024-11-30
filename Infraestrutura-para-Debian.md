@@ -11,8 +11,7 @@ Editar o arquivo /etc/ssl/openssl.cnf
 Inserir as seguintes linhas no final do arquivo
 
 [openssl_init]
-ssl_conf = ssl_configuration    # Section must be registered here
-# I adding new section in the end of the file:
+ssl_conf = ssl_configuration
 [ssl_configuration]
 system_default = tls_system_default
 [tls_system_default]
