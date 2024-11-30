@@ -25,7 +25,7 @@ CipherString = DEFAULT@SECLEVEL=0
 * sudo ufw allow 'Nginx Full'
 
 ## Instalação do Certbot (certificados)
-* sudo apt install certbot python3-certbot-nginx
+* sudo apt install certbot python3-certbot-nginx -y
 
 ### Edite o arquivo deixando apenas o bloco de código abaixo
 user www-data;
