@@ -70,7 +70,7 @@ http {
 * sudo apt install docker-ce docker-ce-cli containerd.io
 ### Configuração opcional: sudo usermod -aG docker $USER
 
-## Instalação MySQL (Docker)
+## Instalação MySQL
 * wget https://repo.mysql.com/mysql-apt-config_0.8.33-1_all.deb
 * dpkg -i mysql-apt-config_0.8.33-1_all.deb
 * apt update
