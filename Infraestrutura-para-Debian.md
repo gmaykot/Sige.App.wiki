@@ -4,7 +4,8 @@ Acessar o terminal e executar os comandos
 * sudo apt upgrade -y
 * sudo apt autoremove
 * sudo reboot
-
+* sudo timedatectl set-timezone America/Sao_Paulo
+* source /etc/default/locale
 ## FIX: Atualização das configurações do OpenSSL (caso for versãop maior que 1.1.1)
 Editar o arquivo /etc/ssl/openssl.cnf
 Inserir as seguintes linhas no final do arquivo
