@@ -5,6 +5,19 @@ Acessar o terminal e executar os comandos
 * sudo apt autoremove
 * sudo reboot
 
+## FIX: Atualização das configurações do OpenSSL (caso for versãop maior que 1.1.1)
+Editar o arquivo /etc/ssl/openssl.cnf
+Inserir as seguintes linhas no final do arquivo
+
+[openssl_init]
+ssl_conf = ssl_configuration    # Section must be registered here
+# I adding new section in the end of the file:
+[ssl_configuration]
+system_default = tls_system_default
+[tls_system_default]
+MinProtocol = TLSv1
+CipherString = DEFAULT@SECLEVEL=0
+
 ## Instalação do NgInx
 * sudo apt install nginx -y
 * sudo systemctl status nginx
