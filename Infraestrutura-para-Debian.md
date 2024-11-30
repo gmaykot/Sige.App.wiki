@@ -35,17 +35,14 @@ error_log /var/log/nginx/error.log;
 
 events {
 	worker_connections 768;
-	# multi_accept on;
-}
+
 http {
 	include /etc/nginx/mime.types;
 
-	# Servidor para o redirecionamento de HTTP para HTTPS
 	server {
 		listen 80;
 		server_name marcozero.tech www.marcozero.tech hmg.marcozero.tech server.marcozero.tech server-hmg.marcozero.tech;
 
-		# Redireciona todas as requisições HTTP para HTTPS
 		return 301 https://$host$request_uri;
 	}
 }
