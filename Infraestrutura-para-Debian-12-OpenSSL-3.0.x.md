@@ -43,7 +43,6 @@ http {
 	server {
 		listen 80;
 		server_name marcozero.tech www.marcozero.tech hmg.marcozero.tech server.marcozero.tech server-hmg.marcozero.tech;
-
 		return 301 https://$host$request_uri;
 	}
 }
@@ -60,16 +59,6 @@ http {
 * rm packages-microsoft-prod.deb
 * apt update
 * sudo apt-get install -y dotnet-sdk-8.0
-* sudo apt-get install -y dotnet-runtime-8.0 (standby)
-
-## Instalação Docker
-* sudo apt install apt-transport-https ca-certificates curl software-properties-common
-* sudo install gpg
-* curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-* echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-* sudo apt update
-* sudo apt install docker-ce docker-ce-cli containerd.io
-### Configuração opcional: sudo usermod -aG docker $USER
 
 ## Instalação MySQL
 * wget https://repo.mysql.com/mysql-apt-config_0.8.33-1_all.deb
