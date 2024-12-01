@@ -73,4 +73,6 @@ Copiar arquivos sige-dotnet-hmg.service e sige-dotnet-prd.service para a pasta /
 * Liberar acesso remoto root
 * Rodar script de criação de usuário e base de dados
 
-## Rodar GitHub Pipelines
+### Rodar GitHub Pipelines
+## Instalar DropBox para backup
+### Habilitar serviço de backup de banco de dados
